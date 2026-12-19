@@ -4,8 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nyttårsbord nAre Scott 2027</title>
-  <meta name="description" content="Lørdag 16. januar 2027 på Nidelven klubbhus. Påmeldingsfrist 9. januar 2027.">
+  <meta name="description" content="Lørdag 16. januar 2027. Påmeldingsfrist 9. januar 2027.">
   <meta name="theme-color" content="#a3162b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Forhåndsvisning når lenken deles i Messenger, Snap, iMessage osv.
+       og:image og og:url må være fulle adresser. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:title" content="Nyttårsbord nAre Scott 2027">
+  <meta property="og:description" content="Lørdag 16. januar 2027. Påmelding innen 9. januar.">
+  <meta property="og:url" content="https://martinolav.github.io/Julebord_nAre_Scott/">
+  <meta property="og:image" content="https://martinolav.github.io/Julebord_nAre_Scott/media/deling.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gjengen i dress rundt et langbord med pils, ved siden av teksten Nyttårsbord nAre Scott 2027.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Familjen+Grotesk:wght@400;600&display=swap">
@@ -15,7 +29,7 @@
 <body>
   <!-- Videoen går på repeat bak forsiden, farget rød så teksten er lett å lese -->
   <div class="bg-video" aria-hidden="true">
-    <video id="bg-video" src="media/fest.mp4" autoplay muted loop playsinline preload="auto"></video>
+    <video id="bg-video" src="media/fest.mp4" poster="media/fest-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
   </div>
   <canvas id="snow" aria-hidden="true"></canvas>
 
@@ -27,7 +41,7 @@
 
         <div class="hero-details">
           <div>
-            <p class="invitation">Du er invitert lørdag 16. januar 2027 på Nidelven klubbhus, Tempeveien 13B. Vi starter klokka 10.</p>
+            <p class="invitation">Du er invitert lørdag 16. januar 2027. Vi starter klokka 10, sted kommer.</p>
             <p class="tagline">Julen er over. Festen er ikke det.</p>
           </div>
 
@@ -72,7 +86,7 @@
           <li>
             <time>18:00</time>
             <h3>Oppmøte</h3>
-            <p>Ved klubbhuset.</p>
+            <p>Ved <a href="https://www.google.com/maps/search/?api=1&amp;query=Tempeveien+13B,+Trondheim" target="_blank" rel="noopener">Nidelven klubbhus, Tempeveien 13B</a>.</p>
           </li>
           <li>
             <time>TBA</time>
@@ -83,7 +97,7 @@
       </section>
 
       <!-- Bildene ligger strødd langs siden. På mobil havner de mellom seksjonene. -->
-      <img class="snap snap-1" src="media/gjengen.jpg" width="1500" height="2000" loading="lazy" alt="Gjengen i dress rundt et langbord i sola, med pils og norske flagg.">
+      <img class="snap snap-1" src="media/gjengen.webp" width="800" height="1067" loading="lazy" alt="Gjengen i dress rundt et langbord i sola, med pils og norske flagg.">
 
       <!-- 3. PRAKTISK INFO -->
       <section class="block">
@@ -95,8 +109,8 @@
           <div><dt>Påmeldingsfrist</dt><dd>9. januar 2027</dd></div>
         </dl>
       </section>
-      <img class="snap snap-2" src="media/selfie.jpg" width="1125" height="2000" loading="lazy" alt="To stykker tar en selfie på dansegulvet, den ene roper med åpen munn.">
-      <img class="snap snap-3" src="media/se-bak-martin.jpg" width="1125" height="2000" loading="lazy" alt="Martin ved et bord fullt av øl og vin. Teksten på bildet sier «Se bak Martin».">
+      <img class="snap snap-2" src="media/selfie.webp" width="800" height="1422" loading="lazy" alt="To stykker tar en selfie på dansegulvet, den ene roper med åpen munn.">
+      <img class="snap snap-3" src="media/se-bak-martin.webp" width="800" height="1422" loading="lazy" alt="Martin ved et bord fullt av øl og vin. Teksten på bildet sier «Se bak Martin».">
     </div>
 
     <!-- 4. PÅMELDING -->
@@ -110,11 +124,6 @@
       </div>
     </section>
   </main>
-
-  <!-- 5. KONTAKT -->
-  <footer>
-    <p>Spørsmål? Send en melding til Martin.</p>
-  </footer>
 
   <script src="script.js?v=2"></script>
 </body>
