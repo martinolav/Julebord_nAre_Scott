@@ -1,7 +1,6 @@
 // ----- NEDTELLING -----
-// Klokkeslettet er ikke bestemt ennå, så vi teller ned til starten av dagen.
-// Når tiden er klar: bytt ut 00:00:00 med for eksempel 18:00:00.
-const EVENT_START = new Date("2027-01-16T00:00:00+01:00");
+// Festen starter klokka 10:00 lørdag 16. januar 2027 (norsk tid).
+const EVENT_START = new Date("2027-01-16T10:00:00+01:00");
 const EVENT_DAY_END = new Date("2027-01-17T06:00:00+01:00");
 
 const numbers = document.getElementById("countdown-numbers");
